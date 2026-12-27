@@ -1,0 +1,451 @@
+{
+  "profile": {
+    "fullName": "VINEESH V",
+    "professionalTitle": "Computer Science & Engineering | Cyber Security",
+    "headline": "Building the Future Through Code, AI & Cybersecurity.",
+    "roles": [
+      "Cybersecurity Enthusiast",
+      "Full Stack Developer",
+      "Python Programmer",
+      "AI Application Developer"
+    ],
+    "shortIntro": "Computer Science and Engineering (Cyber Security) student at AAA College of Engineering and Technology with hands-on exposure to full-stack web development, AI-assisted solutions, and a scheduled cybersecurity internship at AEX Senora.",
+    "aboutMe": "I am VINEESH V, pursuing a B.E. in Computer Science and Engineering (Cyber Security) at AAA College of Engineering and Technology (Aug 2025 – May 2029). I combine strong programming fundamentals in C, C++, Java, and Python with practical full-stack web development experience from my six-month internship at Smarted Innovations (15 Jul 2025 – 14 Jan 2026).\n\nMy core interests sit at the intersection of cybersecurity, responsive software engineering, and AI-assisted application development. I have built projects like an AI Resume Builder designed to produce structured, ATS-friendly resumes, and I continually expand my skills through verified certifications including NPTEL Programming in Java (Elite), MongoDB Basics for Students, UniAthena & CIQ Basics of Python Programming, and NxtWave's AI Automations workshop.\n\nNext, I am joining AEX Senora as an Incoming Cybersecurity Intern (01 Dec 2026 – 28 Feb 2027), working toward a career building secure, intelligent, and dependable digital systems.",
+    "email": "vineeshvinil55@gmail.com",
+    "phone": "+91 62825 70272",
+    "location": "Srivilliputhur, Tamil Nadu, India",
+    "languages": [
+      "Malayalam",
+      "Tamil",
+      "German",
+      "English"
+    ],
+    "heroPhotoUrl": "/uploads/photos/vineesh-hero-portrait.jpeg",
+    "aboutPhotoUrl": "/uploads/photos/vineesh-full-portrait.jpeg",
+    "socialLinks": {
+      "linkedin": "https://www.linkedin.com/in/vineesh-v",
+      "github": "https://github.com/vineeshv-max"
+    },
+    "updatedAt": "2026-12-28T04:00:00.000Z"
+  },
+  "skills": [
+    {
+      "id": "skill-c",
+      "name": "C",
+      "category": "Programming Languages",
+      "description": "Core procedural programming and memory fundamentals.",
+      "source": "Resume",
+      "sortOrder": 1
+    },
+    {
+      "id": "skill-cpp",
+      "name": "C++",
+      "category": "Programming Languages",
+      "description": "Object-oriented programming, problem-solving, and data structures.",
+      "source": "Resume",
+      "sortOrder": 2
+    },
+    {
+      "id": "skill-java",
+      "name": "Java",
+      "category": "Programming Languages",
+      "description": "NPTEL Elite certified (64%, IIT Kharagpur) 12-week course in Java.",
+      "source": "Resume & NPTEL Certificate",
+      "sortOrder": 3
+    },
+    {
+      "id": "skill-python",
+      "name": "Python",
+      "category": "Programming Languages",
+      "description": "Certified in Basics of Python Programming (UniAthena / CIQ, UK).",
+      "source": "Resume & UniAthena Certificate",
+      "sortOrder": 4
+    },
+    {
+      "id": "skill-html",
+      "name": "HTML",
+      "category": "Web Development",
+      "description": "Semantic markup and accessible web page structure.",
+      "source": "Resume",
+      "sortOrder": 5
+    },
+    {
+      "id": "skill-css",
+      "name": "CSS",
+      "category": "Web Development",
+      "description": "Modern layouts, styling systems, and responsive UI craft.",
+      "source": "Resume",
+      "sortOrder": 6
+    },
+    {
+      "id": "skill-js",
+      "name": "JavaScript",
+      "category": "Web Development",
+      "description": "Interactive frontend logic and full-stack web scripting.",
+      "source": "Resume",
+      "sortOrder": 7
+    },
+    {
+      "id": "skill-cyber-foundations",
+      "name": "Cyber Security (B.E. Specialization)",
+      "category": "Cybersecurity",
+      "description": "Undergraduate specialization in Computer Science & Engineering (Cyber Security) with scheduled internship at AEX Senora.",
+      "source": "Resume",
+      "sortOrder": 8
+    },
+    {
+      "id": "skill-oop",
+      "name": "Object-Oriented Programming (OOP)",
+      "category": "Computer Science Fundamentals",
+      "description": "Encapsulation, inheritance, polymorphism, and modular software design.",
+      "source": "Resume",
+      "sortOrder": 9
+    },
+    {
+      "id": "skill-dsa",
+      "name": "Data Structures",
+      "category": "Computer Science Fundamentals",
+      "description": "Core linear and non-linear data organization techniques.",
+      "source": "Resume",
+      "sortOrder": 10
+    },
+    {
+      "id": "skill-algorithms",
+      "name": "Algorithms",
+      "category": "Computer Science Fundamentals",
+      "description": "Algorithmic thinking and structured computational problem analysis.",
+      "source": "Resume",
+      "sortOrder": 11
+    },
+    {
+      "id": "skill-problem-solving",
+      "name": "Problem-Solving",
+      "category": "Computer Science Fundamentals",
+      "description": "Systematic debugging and analytical solution building.",
+      "source": "Resume",
+      "sortOrder": 12
+    },
+    {
+      "id": "skill-backend",
+      "name": "Backend Fundamentals",
+      "category": "Tools and Technologies",
+      "description": "Server-side concepts applied during full-stack internship.",
+      "source": "Resume",
+      "sortOrder": 13
+    },
+    {
+      "id": "skill-databases",
+      "name": "Databases",
+      "category": "Tools and Technologies",
+      "description": "Database integration fundamentals from internship and coursework.",
+      "source": "Resume",
+      "sortOrder": 14
+    },
+    {
+      "id": "skill-mongodb",
+      "name": "MongoDB",
+      "category": "Tools and Technologies",
+      "description": "Verified MongoDB Basics for Students badge (Credly).",
+      "source": "Certificate: MongoDB",
+      "sortOrder": 15
+    },
+    {
+      "id": "skill-pc-essential",
+      "name": "PC Essentials",
+      "category": "Tools and Technologies",
+      "description": "Completed 30-hour value-added course with iTECH Academy.",
+      "source": "Certificate: iTECH Academy",
+      "sortOrder": 16
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-aaa",
+      "institution": "AAA College of Engineering and Technology",
+      "degree": "B.E. Computer Science and Engineering (Cyber Security)",
+      "duration": "Aug 2025 – May 2029",
+      "location": "Sivakasi, Tamil Nadu, India",
+      "description": "Pursuing undergraduate engineering degree specializing in Cyber Security, building foundations in programming, data structures, algorithms, web technologies, and secure computing.",
+      "skills": [
+        "Cyber Security",
+        "C",
+        "C++",
+        "Java",
+        "Python",
+        "Data Structures",
+        "Algorithms",
+        "OOP"
+      ],
+      "sortOrder": 1
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-aex-senora",
+      "organization": "AEX Senora",
+      "role": "Incoming Cybersecurity Intern",
+      "duration": "01 Dec 2026 – 28 Feb 2027",
+      "status": "upcoming",
+      "description": "Scheduled three-month internship commencing 1 December 2026.",
+      "skills": [
+        "Cybersecurity"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "id": "exp-smarted",
+      "organization": "Smarted Innovations",
+      "role": "Full Stack Web Development Intern",
+      "duration": "15 Jul 2025 – 14 Jan 2026",
+      "status": "completed",
+      "description": "Completed a six-month internship with practical exposure to responsive web development using HTML, CSS and JavaScript, alongside backend concepts, database integration and deployment.",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive Design",
+        "Backend Fundamentals",
+        "Databases",
+        "Deployment"
+      ],
+      "supportingDocUrl": "/uploads/certificates/smarted-fullstack-internship-2026.jpeg",
+      "sortOrder": 2
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-ai-resume-builder",
+      "slug": "ai-resume-builder",
+      "name": "AI Resume Builder",
+      "shortDescription": "Developed an AI-powered web application that helps users create structured, ATS-friendly resumes through a responsive interface and AI-assisted content generation.",
+      "detailedDescription": "AI Resume Builder is a responsive, AI-powered web application designed to help students and professionals craft clear, structured, ATS-friendly resumes without struggling with layout or phrasing. The application pairs an intuitive responsive interface with AI-assisted content generation so users can organize their experience, skills, education, and projects into clean resume formats ready for applications.",
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive Design",
+        "AI-assisted Development"
+      ],
+      "liveUrl": "https://airesumebuilderteama.lovable.app",
+      "status": "Completed",
+      "featured": true,
+      "highlights": [
+        "Structured, ATS-friendly resume creation workflow",
+        "Responsive interface usable across desktop and mobile",
+        "AI-assisted content generation for clear professional summaries and bullets"
+      ],
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-smarted-fsd",
+      "title": "Full Stack Web Development — Internship Completion",
+      "recipientName": "VINEESH V",
+      "issuingOrganization": "SmartED Innovations (USNG Learnspace EdTech Pvt Ltd)",
+      "issueDate": "11 Sep 2026",
+      "year": 2026,
+      "category": "Internships",
+      "certificateType": "Certificate of Internship Completion",
+      "credentialId": "FSWD1685",
+      "verificationUrl": "https://me-qr.com/Tvo21qff",
+      "skills": [
+        "Full Stack Web Development",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Backend Fundamentals",
+        "Databases"
+      ],
+      "fileUrl": "/uploads/certificates/smarted-fullstack-internship-2026.jpeg",
+      "fileMimeType": "image/jpeg",
+      "originalFileName": "WhatsApp Image 2026-12-28 at 9.50.44 PM.jpeg",
+      "scoreOrDetails": "Student ID: FSWD1685 · Signed by Sai Sreekar, Director & Co-founder",
+      "needsReview": false,
+      "reviewNotes": "Certificate issue date is 11 Sep 2026 (resume lists internship duration as 15 Jul 2025 – 14 Jan 2026). Both preserved verbatim.",
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "cert-nptel-java",
+      "title": "Programming in Java (Elite)",
+      "recipientName": "VINEESH V",
+      "issuingOrganization": "NPTEL — IIT Kharagpur (MoE, Govt. of India / SWAYAM)",
+      "issueDate": "JUL-OCT 2026",
+      "year": 2026,
+      "category": "Programming",
+      "certificateType": "NPTEL Online Certification (12-week course)",
+      "credentialId": "NPTEL26CS153S1267601457",
+      "verificationUrl": "https://nptel.ac.in/verify/NOC-EFPW-XZMY-ZE8CQ",
+      "skills": [
+        "Java",
+        "OOP",
+        "Programming"
+      ],
+      "fileUrl": "/uploads/certificates/nptel-programming-java-2026.jpeg",
+      "fileMimeType": "image/jpeg",
+      "originalFileName": "WhatsApp Image 2026-12-28 at 9.50.44 PM (1).jpeg",
+      "scoreOrDetails": "Elite · Consolidated Score: 64% (Assignments 19.53/25, Proctored Exam 43.5/75) · 4 Credits · 42,917 candidates",
+      "needsReview": false,
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "cert-uniathena-python",
+      "title": "Basics of Python Programming",
+      "recipientName": "Vineesh V",
+      "issuingOrganization": "UniAthena & Cambridge International Qualifications, UK (CIQ)",
+      "issueDate": "01 August 2026",
+      "year": 2026,
+      "category": "Programming",
+      "certificateType": "Course Completion Certificate (Blockchain Verified)",
+      "credentialId": "1850-0274-4419",
+      "verificationUrl": "https://uniathena.com/verify/certificate?certID=1850-0274-4419",
+      "skills": [
+        "Python",
+        "Programming Fundamentals"
+      ],
+      "fileUrl": "/uploads/certificates/uniathena-python-basics-2026.jpeg",
+      "fileMimeType": "image/jpeg",
+      "originalFileName": "WhatsApp Image 2026-12-28 at 9.50.43 PM (1).jpeg",
+      "scoreOrDetails": "Blockchain ID: 1850-0274-4419 · QR verification code printed on certificate",
+      "needsReview": false,
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "cert-mongodb-basics",
+      "title": "MongoDB Basics for Students",
+      "recipientName": "Vineesh V",
+      "issuingOrganization": "MongoDB, Inc.",
+      "issueDate": "Aug 21, 2025",
+      "year": 2025,
+      "category": "Web Development",
+      "certificateType": "Proof of Completion / MongoDB Skill Badge",
+      "credentialId": "03b666dc-0cee-4310-bf13-c4b6de8ecb68",
+      "verificationUrl": "https://www.credly.com/badges/03b666dc-0cee-4310-bf13-c4b6de8ecb68",
+      "skills": [
+        "MongoDB",
+        "NoSQL Databases",
+        "Database Fundamentals"
+      ],
+      "fileUrl": "/uploads/certificates/mongodb-basics-students-2025.jpeg",
+      "fileMimeType": "image/jpeg",
+      "originalFileName": "WhatsApp Image 2026-12-28 at 9.50.42 PM (1).jpeg",
+      "scoreOrDetails": "Signed by Raghu Viswanathan, VP, Education, Academia, and Documentation",
+      "needsReview": false,
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "cert-nxtwave-ai",
+      "title": "Build AI Automations That Work For You",
+      "recipientName": "VINEESH V",
+      "issuingOrganization": "NxtWave™",
+      "issueDate": "May 24, 2026",
+      "year": 2026,
+      "category": "Artificial Intelligence",
+      "certificateType": "Workshop Certificate of Participation",
+      "skills": [
+        "AI Automations",
+        "MCP",
+        "AI Development"
+      ],
+      "fileUrl": "/uploads/certificates/nxtwave-ai-automations-2026.jpeg",
+      "fileMimeType": "image/jpeg",
+      "originalFileName": "WhatsApp Image 2026-12-28 at 9.50.42 PM.jpeg",
+      "scoreOrDetails": "Workshop by Mr Revanth Konakanchi (MCP expert, IIT Guwahati alumnus) · Signed by Rahul Attuluri, CEO",
+      "needsReview": false,
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "cert-ad-futurestack-fde",
+      "title": "Forward Deployed Engineering (FDE) – Roles, Skills & Career Opportunities",
+      "recipientName": "VINEESH V",
+      "issuingOrganization": "AD FutureStack Solutions",
+      "issueDate": "26 September 2026",
+      "year": 2026,
+      "category": "Technical Events",
+      "certificateType": "Webinar Certificate of Participation",
+      "skills": [
+        "Forward Deployed Engineering",
+        "Software Engineering"
+      ],
+      "fileUrl": "/uploads/certificates/ad-futurestack-fde-2026.jpeg",
+      "fileMimeType": "image/jpeg",
+      "originalFileName": "WhatsApp Image 2026-12-28 at 9.50.43 PM (2).jpeg",
+      "scoreOrDetails": "Issued 26-09-2026 · Signed by Arunraja K, Founder",
+      "needsReview": false,
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "cert-itech-pc-essential",
+      "title": "PC - ESSENTIAL (5-Day Value Added Course)",
+      "recipientName": "VINEESH V",
+      "issuingOrganization": "iTECH Academy (Pearson VUE Authorised Test Center)",
+      "issueDate": "14 Nov 2025",
+      "year": 2025,
+      "category": "Other Achievements",
+      "certificateType": "Course Completion Certificate (30 Hrs)",
+      "skills": [
+        "PC Essentials",
+        "Computer Hardware",
+        "IT Fundamentals"
+      ],
+      "fileUrl": "/uploads/certificates/itech-pc-essential-2025.jpeg",
+      "fileMimeType": "image/jpeg",
+      "originalFileName": "WhatsApp Image 2026-12-28 at 9.50.43 PM.jpeg",
+      "scoreOrDetails": "Duration: 10 Nov 2025 – 14 Nov 2025 (30 Hrs) · Venue: AAA Engineering and Technology, Sivakasi",
+      "needsReview": false,
+      "createdAt": "2026-12-28T04:00:00.000Z",
+      "updatedAt": "2026-12-28T04:00:00.000Z"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-nptel-elite",
+      "title": "NPTEL Elite Certification — Programming in Java",
+      "issuer": "IIT Kharagpur / MoE, Govt. of India",
+      "date": "JUL-OCT 2026",
+      "description": "Achieved Elite status with a consolidated score of 64% (Assignments 19.53/25, Proctored Exam 43.5/75) among 42,917 registered candidates.",
+      "category": "Certification Honor",
+      "supportingDocUrl": "/uploads/certificates/nptel-programming-java-2026.jpeg",
+      "createdAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "ach-aex-offer",
+      "title": "Selected as Incoming Cybersecurity Intern at AEX Senora",
+      "issuer": "AEX Senora",
+      "date": "01 Dec 2026 – 28 Feb 2027",
+      "description": "Scheduled three-month cybersecurity internship commencing 1 December 2026.",
+      "category": "Career Milestone",
+      "createdAt": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "ach-smarted-intern",
+      "title": "Completed 6-Month Full Stack Web Development Internship",
+      "issuer": "Smarted Innovations",
+      "date": "15 Jul 2025 – 14 Jan 2026",
+      "description": "Gained practical exposure to HTML, CSS, JavaScript, responsive design, backend concepts, database integration, and deployment.",
+      "category": "Internship",
+      "supportingDocUrl": "/uploads/certificates/smarted-fullstack-internship-2026.jpeg",
+      "createdAt": "2026-12-28T04:00:00.000Z"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "resume-initial-2026",
+      "fileName": "vineesh-v-resume.pdf",
+      "originalFileName": "Resume VINEESHV.pdf",
+      "fileUrl": "/uploads/resume/vineesh-v-resume.pdf",
+      "fileSize": 3722,
+      "uploadedAt": "2026-12-28T04:00:00.000Z",
+      "isActive": true,
+      "extractedSummary": "B.E. CSE (Cyber Security) student at AAA College of Engineering and Technology (Aug 2025 – May 2029). Incoming Cybersecurity Intern at AEX Senora; Completed Full Stack Web Development Intern at Smarted Innovations. Skills: C, C++, Java, Python, HTML, CSS, JavaScript, OOP, DSA, Databases, Deployment, AI-assisted Development."
+    }
+  ],
+  "messages": []
+}

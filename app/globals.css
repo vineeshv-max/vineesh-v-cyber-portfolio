@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-void: #02040a;
+    --bg-navy: #050a18;
+    --accent-cyan: #22d3ee;
+    --accent-blue: #3b82f6;
+    --accent-violet: #7c3aed;
+    --glass-border: rgba(186, 230, 253, 0.11);
+    --glass-surface: rgba(8, 14, 30, 0.56);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-void);
+    color: #e2e8f0;
+  }
+
+  body {
+    background-color: var(--bg-void);
+    color: #e2e8f0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgba(34, 211, 238, 0.28);
+    color: #f8fafc;
+  }
+}
+
+@layer components {
+  /* Ultra-premium Cyber Noir Glass Surface */
+  .cyber-glass {
+    background: linear-gradient(
+      145deg,
+      rgba(12, 20, 42, 0.54) 0%,
+      rgba(4, 8, 20, 0.72) 100%
+    );
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 24px 64px -24px rgba(0, 0, 0, 0.85),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+
+  .cyber-glass-hover {
+    transition: border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .cyber-glass-hover:hover {
+    border-color: rgba(56, 189, 248, 0.34);
+    box-shadow: 0 0 36px rgba(34, 211, 238, 0.12),
+      0 0 60px rgba(124, 58, 237, 0.08),
+      0 28px 68px -22px rgba(0, 0, 0, 0.9),
+      inset 0 1px 0 rgba(224, 242, 254, 0.16);
+  }
+
+  .noir-panel {
+    background: linear-gradient(
+      160deg,
+      rgba(13, 21, 43, 0.5) 0%,
+      rgba(5, 9, 22, 0.74) 100%
+    );
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.075);
+    box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.92),
+      inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  }
+
+  /* Subtle technical dot/line matrix */
+  .cyber-grid-bg {
+    background-image: linear-gradient(
+        to right,
+        rgba(148, 163, 184, 0.045) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        to bottom,
+        rgba(148, 163, 184, 0.045) 1px,
+        transparent 1px
+      );
+    background-size: 64px 64px;
+  }
+
+  /* Cinematic subtle grain texture for editorial depth */
+  .noir-grain {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  .cyber-heading-gradient {
+    background: linear-gradient(
+      112deg,
+      #ffffff 10%,
+      #dbeafe 42%,
+      #67e8f9 74%,
+      #a78bfa 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .cyber-heading-silver {
+    background: linear-gradient(125deg, #f8fafc 10%, #cbd5e1 65%, #7dd3fc 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .cyber-input {
+    @apply w-full rounded-xl border border-white/10 bg-noir-950/75 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition duration-200 focus:border-cyan-400/55 focus:bg-noir-900/80 focus:ring-2 focus:ring-cyan-400/15;
+  }
+
+  .cyber-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500 px-6 py-2.5 text-sm font-semibold text-slate-950 shadow-[0_0_30px_rgba(34,211,238,0.28)] transition duration-200 hover:brightness-110 hover:shadow-[0_0_40px_rgba(56,189,248,0.42)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .cyber-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-5 py-2.5 text-sm font-medium text-slate-100 backdrop-blur-xl transition duration-200 hover:border-cyan-300/45 hover:bg-white/[0.08] hover:text-white hover:shadow-[0_0_24px_rgba(34,211,238,0.16)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  /* Animated conic-border wrapper for Resume Showcase & signature spotlight */
+  .animated-border-shell {
+    position: relative;
+    overflow: hidden;
+    padding: 1px;
+  }
+
+  .animated-border-shell::before {
+    content: "";
+    position: absolute;
+    inset: -60%;
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      rgba(34, 211, 238, 0.72) 55deg,
+      rgba(124, 58, 237, 0.45) 110deg,
+      transparent 160deg,
+      transparent 360deg
+    );
+    animation: borderOrbit 7s linear infinite;
+    pointer-events: none;
+  }
+
+  .section-eyebrow {
+    @apply inline-flex items-center gap-3 font-mono text-[11px] font-medium uppercase tracking-[0.28em] text-cyan-300/90;
+  }
+
+  .section-eyebrow::before {
+    content: "";
+    @apply h-[1px] w-8 bg-gradient-to-r from-cyan-400 to-transparent;
+  }
+}
+
+/* Custom cursor hiding only on desktop fine-pointer when active */
+@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body.cyber-cursor-active,
+  body.cyber-cursor-active a,
+  body.cyber-cursor-active button,
+  body.cyber-cursor-active [role="button"] {
+    cursor: none !important;
+  }
+  body.cyber-cursor-active input,
+  body.cyber-cursor-active textarea,
+  body.cyber-cursor-active select {
+    cursor: text !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #02040a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.3), rgba(124, 58, 237, 0.25));
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
