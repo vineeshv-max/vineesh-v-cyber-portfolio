@@ -28,6 +28,7 @@ export function HeroSection({ profile, onOpenResume }: HeroSectionProps) {
     : ["Cybersecurity Enthusiast", "Full Stack Developer"];
 
   // Subtle 3D portrait parallax following mouse
+  const [photoSheen, setPhotoSheen] = useState({ x: 50, y: 35, opacity: 0 });
   const mx = useMotionValue(0);
   const my = useMotionValue(0);
   const smx = useSpring(mx, { stiffness: 120, damping: 24 });
@@ -237,12 +238,34 @@ export function HeroSection({ profile, onOpenResume }: HeroSectionProps) {
             style={{ rotateX, rotateY, transformPerspective: 1200 }}
             className="relative w-full will-change-transform"
           >
-            <div className="noir-panel relative overflow-hidden rounded-[2.2rem] border-white/15 p-2.5 shadow-glow-strong">
+            <div
+              onMouseMove={(e) => {
+                if (window.matchMedia("(pointer: coarse)").matches) return;
+                const r = e.currentTarget.getBoundingClientRect();
+                setPhotoSheen({
+                  x: ((e.clientX - r.left) / r.width) * 100,
+                  y: ((e.clientY - r.top) / r.height) * 100,
+                  opacity: 1,
+                });
+              }}
+              onMouseLeave={() => setPhotoSheen((s) => ({ ...s, opacity: 0 }))}
+              className="noir-panel relative overflow-hidden rounded-[2.2rem] border-white/15 p-2.5 shadow-glow-strong"
+            >
               <div className="relative aspect-[3/4] overflow-hidden rounded-[1.7rem] bg-noir-950">
                 <img
                   src={profile.heroPhotoUrl}
                   alt={`${profile.fullName} — Professional Portrait`}
                   className="h-full w-full object-cover object-top"
+                />
+                {/* Cursor-tracked soft holographic glass light reflection */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+                  style={{
+                    opacity: photoSheen.opacity,
+                    background: `radial-gradient(360px circle at ${photoSheen.x}% ${photoSheen.y}%, rgba(0, 229, 255, 0.22), rgba(117, 69, 255, 0.08) 34%, transparent 66%)`,
+                    mixBlendMode: "screen",
+                  }}
                 />
                 {/* Cinematic edge light blend (preserves authentic face clarity) */}
                 <div

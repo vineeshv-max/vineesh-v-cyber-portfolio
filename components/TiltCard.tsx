@@ -52,13 +52,17 @@ export function TiltCard({
       }}
       className={`relative will-change-transform ${className}`}
     >
-      {/* Dynamic specular light reflection */}
+      {/* Iridescent holographic cyan-blue-violet light reflection following mouse */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-10 rounded-[inherit] transition-opacity duration-300"
         style={{
           opacity: sheen.opacity,
-          background: `radial-gradient(420px circle at ${sheen.x}% ${sheen.y}%, rgba(56, 189, 248, 0.14), rgba(124, 58, 237, 0.06) 32%, transparent 64%)`,
+          background:
+            cursorMode === "certificate"
+              ? `radial-gradient(360px circle at ${sheen.x}% ${sheen.y}%, rgba(0, 229, 255, 0.22), rgba(117, 69, 255, 0.14) 30%, rgba(224, 242, 254, 0.08) 48%, transparent 70%)`
+              : `radial-gradient(440px circle at ${sheen.x}% ${sheen.y}%, rgba(56, 189, 248, 0.18), rgba(117, 69, 255, 0.09) 34%, transparent 66%)`,
+          mixBlendMode: "screen",
         }}
       />
       {children}

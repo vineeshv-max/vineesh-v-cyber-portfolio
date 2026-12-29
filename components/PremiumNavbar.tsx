@@ -101,7 +101,7 @@ export function PremiumNavbar({ onOpenResume }: PremiumNavbarProps) {
                 key={link.id}
                 href={link.href}
                 data-cursor="link"
-                className={`relative rounded-full px-3.5 py-1.5 text-[12px] font-medium tracking-wide transition ${
+                className={`group relative overflow-hidden rounded-full px-3.5 py-1.5 text-[12px] font-medium tracking-wide transition ${
                   isActive ? "text-white" : "text-slate-400 hover:text-slate-100"
                 }`}
               >
@@ -113,16 +113,25 @@ export function PremiumNavbar({ onOpenResume }: PremiumNavbarProps) {
                   />
                 )}
                 {link.label}
+                {/* Animated light-sweep underline on hover */}
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute bottom-1 left-3 right-3 h-[1.5px] origin-left scale-x-0 rounded-full bg-gradient-to-r from-cyan-300 via-sky-400 to-violet-400 transition-transform duration-300 ease-out group-hover:scale-x-100"
+                />
               </a>
             );
           })}
           <Link
             href="/blog"
             data-cursor="link"
-            className="inline-flex items-center gap-1 rounded-full px-3.5 py-1.5 text-[12px] font-medium text-cyan-200 transition hover:bg-cyan-400/10 hover:text-white"
+            className="group relative inline-flex items-center gap-1 overflow-hidden rounded-full px-3.5 py-1.5 text-[12px] font-medium text-cyan-200 transition hover:bg-cyan-400/10 hover:text-white"
           >
             Blog
             <ArrowUpRight className="h-3 w-3" />
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute bottom-1 left-3 right-3 h-[1.5px] origin-left scale-x-0 rounded-full bg-gradient-to-r from-cyan-300 via-sky-400 to-violet-400 transition-transform duration-300 ease-out group-hover:scale-x-100"
+            />
           </Link>
         </nav>
 

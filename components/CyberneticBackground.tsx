@@ -662,24 +662,40 @@ export function CyberneticBackground({ subtle = false }: { subtle?: boolean }) {
 
       // Update reactive 3D cyber objects with smooth distance-based interpolation
       for (const obj of reactiveObjects) {
-        if (!reducedMotion) {
-          obj.group.position.x =
-            obj.basePos.x + Math.sin(t * obj.floatFreq + obj.floatPhase) * obj.floatAmp.x;
-          obj.group.position.y =
-            obj.basePos.y + Math.cos(t * obj.floatFreq * 0.85 + obj.floatPhase) * obj.floatAmp.y;
-        }
+        let repelX = 0;
+        let repelY = 0;
 
         // Compute screen-space proximity between mouse and this 3D object
         let targetGlow = 0;
         if (hasMouse && !isMobile && !reducedMotion) {
           obj.group.getWorldPosition(tempVec);
           tempVec.project(camera);
-          const dist = Math.hypot(tempVec.x - mouseNdc.x, tempVec.y - mouseNdc.y);
+          const dx = tempVec.x - mouseNdc.x;
+          const dy = tempVec.y - mouseNdc.y;
+          const dist = Math.hypot(dx, dy);
 
           if (dist < 0.46) {
             const norm = 1 - dist / 0.46;
             targetGlow = Math.pow(norm, 1.35);
+            if (dist > 0.01) {
+              // Subtle graceful nudge away from cursor
+              repelX = (dx / dist) * targetGlow * 0.42;
+              repelY = (dy / dist) * targetGlow * 0.34;
+            }
           }
+        }
+
+        if (!reducedMotion) {
+          const targetX =
+            obj.basePos.x +
+            Math.sin(t * obj.floatFreq + obj.floatPhase) * obj.floatAmp.x +
+            repelX;
+          const targetY =
+            obj.basePos.y +
+            Math.cos(t * obj.floatFreq * 0.85 + obj.floatPhase) * obj.floatAmp.y +
+            repelY;
+          obj.group.position.x += (targetX - obj.group.position.x) * 0.075;
+          obj.group.position.y += (targetY - obj.group.position.y) * 0.075;
         }
 
         // Smooth lerp (never sudden jumps!)

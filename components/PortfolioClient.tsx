@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import type {
   Achievement,
   Certificate,
@@ -11,6 +11,7 @@ import type {
   ResumeFile,
   Skill,
 } from "@/lib/types";
+import { CyberGenesisIntro } from "./intro/CyberGenesisIntro";
 import { CyberneticBackground } from "./CyberneticBackground";
 import { PremiumNavbar } from "./PremiumNavbar";
 import { HeroSection } from "./HeroSection";
@@ -48,42 +49,58 @@ export function PortfolioClient({
   activeResume,
 }: PortfolioClientProps) {
   const [resumeOpen, setResumeOpen] = useState(false);
+  const [revealed, setRevealed] = useState(true);
+
+  const handleRevealChange = useCallback((isRevealed: boolean) => {
+    setRevealed(isRevealed);
+  }, []);
 
   return (
     <div className="relative min-h-screen overflow-x-clip">
-      <CyberneticBackground />
-      <div className="relative z-10">
-        <PremiumNavbar onOpenResume={() => setResumeOpen(true)} />
+      <CyberGenesisIntro onRevealChange={handleRevealChange} />
 
-        <main>
-          <HeroSection
-            profile={profile}
-            onOpenResume={() => setResumeOpen(true)}
-          />
-          <AboutSection
-            profile={profile}
-            stats={{
-              certificates: certificates.length,
-              internships: experiences.length,
-              skills: skills.length,
-              languages: profile.languages.length,
-            }}
-          />
-          <SkillsSection skills={skills} />
-          <TimelineSection education={education} experiences={experiences} />
-          <ProjectShowcase projects={projects} />
-          <BlogSection />
-          <CertificateVault certificates={certificates} />
-          <AchievementsSection achievements={achievements} />
-          <ResumeShowcase
-            profile={profile}
-            resume={activeResume}
-            onOpenResume={() => setResumeOpen(true)}
-          />
-          <ContactSection profile={profile} />
-        </main>
+      <div
+        className="transition-[opacity,transform] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)]"
+        style={{
+          opacity: revealed ? 1 : 0,
+          transform: revealed ? "none" : "scale(1.04)",
+          willChange: revealed ? "auto" : "transform, opacity",
+        }}
+      >
+        <CyberneticBackground />
+        <div className="relative z-10">
+          <PremiumNavbar onOpenResume={() => setResumeOpen(true)} />
 
-        <Footer profile={profile} />
+          <main>
+            <HeroSection
+              profile={profile}
+              onOpenResume={() => setResumeOpen(true)}
+            />
+            <AboutSection
+              profile={profile}
+              stats={{
+                certificates: certificates.length,
+                internships: experiences.length,
+                skills: skills.length,
+                languages: profile.languages.length,
+              }}
+            />
+            <SkillsSection skills={skills} />
+            <TimelineSection education={education} experiences={experiences} />
+            <ProjectShowcase projects={projects} />
+            <BlogSection />
+            <CertificateVault certificates={certificates} />
+            <AchievementsSection achievements={achievements} />
+            <ResumeShowcase
+              profile={profile}
+              resume={activeResume}
+              onOpenResume={() => setResumeOpen(true)}
+            />
+            <ContactSection profile={profile} />
+          </main>
+
+          <Footer profile={profile} />
+        </div>
       </div>
 
       <ResumeModal
