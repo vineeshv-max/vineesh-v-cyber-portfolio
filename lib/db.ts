@@ -44,7 +44,11 @@ async function readLocalDb(): Promise<PortfolioData> {
     return parsed;
   } catch {
     const seed = getInitialPortfolioData();
-    await writeLocalDb(seed);
+    try {
+      await writeLocalDb(seed);
+    } catch {
+      // Gracefully fall back to in-memory seed on read-only serverless filesystems (e.g. Vercel without Supabase)
+    }
     return seed;
   }
 }

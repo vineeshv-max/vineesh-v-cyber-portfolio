@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   serverExternalPackages: ["pdf-parse", "sharp"],
+  outputFileTracingIncludes: {
+    "/*": ["./data/**/*", "./public/uploads/**/*"],
+  },
 };
 
 export default nextConfig;
